@@ -1,92 +1,63 @@
 # ¡Hola! 👋 Soy Valentín
 
-## Bienvenido a mi perfil de GitHub
+**Técnico en Informática · Desarrollador Full Stack Junior** de Paraná, Entre Ríos, Argentina 🇦🇷
 
-Me apasiona el desarrollo **Frontend** y **Backend**. Disfruto crear aplicaciones, desarrollar APIs, aprender nuevas tecnologías y resolver problemas mediante el código.
+Me apasiona el desarrollo **Frontend** y **Backend**: crear aplicaciones, desarrollar APIs, aprender tecnologías nuevas y resolver problemas mediante el código.
 
-Actualmente estoy fortaleciendo mis conocimientos en **JavaScript, Node.js, Express y PostgreSQL**, mientras amplío mis habilidades en **Frontend** con desarrollo de aplicaciones SPA, consumo de APIs REST, integración de Inteligencia Artificial y despliegue de proyectos en Vercel.
+Vengo del mundo del **soporte técnico**: trabajé más de 4 años en una mesa de ayuda técnica en el sector bancario y desde 2019 atiendo como técnico independiente (reparación de PCs, instalación de cámaras de seguridad). Eso me dio algo que valoro mucho a la hora de programar: entender al usuario real y resolver problemas con paciencia y criterio.
 
-* 🌍 Vivo en Paraná, Entre Ríos, Argentina.
-* 🖥️ Puedes visitar mi perfil de GitHub en: **https://github.com/Peepzis**
-* ✉️ Puedes contactarme en: **valentin.heyde99@gmail.com**
-* 🧠 Actualmente estoy aprendiendo:
-  * JavaScript moderno (ES6+)
-  * Node.js y Express
-  * PostgreSQL
-  * Responsive Design y Mobile First
-  * Single Page Applications (SPA)
-  * Consumo de APIs REST
-  * Integración de Inteligencia Artificial
-  * Vercel y Serverless Functions
-  * Unit Testing
+## 🧰 Tecnologías
 
-## 💻 Tecnologías
+**Con las que trabajo:**
 
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git"/>
-</a>
+![Git](https://skillicons.dev/icons?i=git,js,html,css,nodejs,express,postgres,vscode,cs)
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/>
-</a>
+**Las que estoy reforzando:**
 
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" title="HTML5"/>
-</a>
+![React](https://skillicons.dev/icons?i=react,ts,firebase,vercel)
 
-<a href="https://www.w3.org/TR/CSS/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" title="CSS3"/>
-</a>
+## 🧠 Actualmente estoy aprendiendo
 
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" title="NodeJS"/>
-</a>
+- JavaScript moderno (ES6+) y **TypeScript**
+- **React** (React Router, SPA, componentes)
+- Node.js y Express
+- PostgreSQL y **Firebase**
+- Consumo de APIs REST
+- Responsive Design y Mobile First
+- Integración de Inteligencia Artificial (APIs de IA y servidores MCP)
+- Vercel y Serverless Functions
+- Unit Testing
 
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" width="36" height="36" alt="Express" title="Express"/>
-</a>
+## 🚀 Proyectos
 
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"/>
-</a>
+### 🗂️ Gestor Estratégico de Tareas
+App web (SPA) donde cada usuario se registra, inicia sesión y administra solo sus tareas, con sincronización en tiempo real y un resumen que se envía por email. Las reglas de seguridad de Firestore garantizan que nadie vea datos ajenos, y la función de envío corre en el servidor (Vercel Functions + AWS SES).
+**Stack:** React, TypeScript, Vite, React Router, Firebase Auth, Firestore, AWS SES, Vitest y React Testing Library.
+🔗 [Demo](https://proyecto4-eta.vercel.app) · [Repositorio](https://github.com/Peepzis/ProyectoM4-valentinHeyde)
 
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" alt="VS Code" title="VS Code"/>
-</a>
+### 🤖 ComicSansCon · Chat con personajes de IA
+SPA para chatear con He-Man y Skeletor, con respuestas generadas por Gemini en el estilo de cada personaje y manteniendo el historial de la conversación. La clave de la API vive en una función serverless, nunca en el navegador.
+**Stack:** HTML, CSS y JavaScript modular, router propio, Vercel Serverless Functions, API de Gemini.
+🔗 [Repositorio](https://github.com/Peepzis/ProyectoM3)
 
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" title="C#"/>
-</a>
-</p>
+### 🔌 Servidor MCP para GitHub
+Servidor MCP (Model Context Protocol) que permite a un asistente de IA operar sobre GitHub: listar y crear repositorios, listar y crear issues, y crear commits. Las entradas de cada herramienta se validan con esquemas.
+**Stack:** TypeScript, Node.js, MCP SDK, Octokit, Zod y Vitest.
+🔗 [Repositorio](https://github.com/Peepzis/ProyectoM5-ValentinHeyde)
 
-## 🌐 Redes sociales
+## 🛠️ Servicio técnico
 
-<p align="left">
+Además de programar, ofrezco servicio técnico de PCs en Paraná (limpieza, cambio de pasta térmica, instalación de sistemas operativos) bajo el nombre **VH Paraná**:
+📸 [@vh.parana](https://www.instagram.com/vh.parana)
 
-<a href="https://www.github.com/Peepzis" target="_blank" rel="noreferrer">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" />
-</picture>
-</a>
+## 🎯 Objetivo
 
-<a href="https://www.linkedin.com/in/valentín-heyde-21708428a" target="_blank" rel="noreferrer">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" />
-</picture>
-</a>
+Soy desarrollador **Full Stack Junior** con muchas ganas de aprender y seguir creciendo profesionalmente. Estoy ampliando mis conocimientos con cursos y proyectos personales, con el objetivo de ganar experiencia, mejorar mis habilidades y aportar valor en cada desafío que se presente. Creo en el aprendizaje continuo y disfruto enfrentar nuevos retos que me permitan evolucionar como desarrollador.
 
-</p>
+## 📫 Contacto
 
----
-
-## 🚀 Objetivo
-
-Soy un desarrollador **Full Stack Junior** con muchas ganas de aprender y seguir creciendo profesionalmente. Actualmente me encuentro ampliando mis conocimientos mediante cursos y proyectos personales, con el objetivo de adquirir experiencia, mejorar mis habilidades y aportar valor en cada desafío que se presente.
-Creo en el aprendizaje continuo y disfruto enfrentar nuevos retos que me permitan evolucionar como desarrollador.
+- 📧 [valentin.heyde99@gmail.com](mailto:valentin.heyde99@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/valentin-heyde)
+- 🐙 [GitHub](https://github.com/Peepzis)
 
 ¡Gracias por visitar mi perfil! ⭐
